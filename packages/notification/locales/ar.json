@@ -1,0 +1,14 @@
+{
+  "Title is required": "العنوان مطلوب",
+  "Description is  required": "الوصف مطلوب",
+  "Choose a valid role": "يرجى اختيار دور صالح",
+  "Notification added successfully": "تمت إضافة الإشعار بنجاح",
+  "notification listing fetched successfully": "تم جلب قائمة الإشعارات بنجاح",
+  "Success": "نجاح",
+  "Internal Server Error": "خطأ داخلي في الخادم",
+  "Notification deleted successfully": "تم حذف الإشعار بنجاح",
+  "No Data Found": "لم يتم العثور على بيانات",
+  "Already Exist": "موجود بالفعل",
+  "PRODUCTS_TITLE": "حالة المنتجات",
+  "PRODUCTS_ACCEPTED_PUSH_BODY": "قام المشرف بتحديث حالة منتجاتك"
+}

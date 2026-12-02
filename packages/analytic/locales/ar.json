@@ -1,0 +1,11 @@
+{
+  "Internal Server Error": "خطأ داخلي في الخادم",
+  "Success": "نجاح",
+  "Role is required": "الدور مطلوب",
+  "No data found": "لم يتم العثور على بيانات",
+  "GET_DASHBOARDS": "تم جلب بيانات لوحة التحكم بنجاح",
+  "DASHBOARD_DATA": "بيانات لوحة التحكم",
+  "SERVER_ERROR": "خطأ في الخادم",
+  "WEEKLY_ORDER_DATA": "بيانات الطلبات الأسبوعية",
+  "WEEKLY_ORDER_REVENUE": "إيرادات الطلبات الأسبوعية"
+}

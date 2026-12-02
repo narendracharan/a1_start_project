@@ -1,0 +1,17 @@
+{
+  "name": "analytic",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.js",
+  "scripts": {
+    "start": "nodemon server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.8.0",
+  "dependencies": {
+    "common": "workspace:*",
+    "moment": "^2.30.1"
+  }
+}

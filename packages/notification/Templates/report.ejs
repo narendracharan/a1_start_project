@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Deals On — Invoice</title>
+  </head>
+
+  <body style="margin: 0; background: #0abde314; font-family: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial;">
+    <div style="max-width: 900px; margin: 32px auto; background: #fff; border-radius: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.08); overflow: hidden;">
+
+      <!-- Header -->
+      <div style="display: flex; align-items: center; justify-content: space-between; padding: 24px 28px; background: #211034; color: #fff;">
+        <div style="display: flex; align-items: center; gap: 14px">
+          <img src="https://ecommercemedia.s3.ap-south-1.amazonaws.com/Seller/dealson-logo1755516451378.png" alt="Deals On Logo" style="height: 40px"/>
+        </div>
+        <div style="text-align: right">
+          <div style="font-size: 14px; letter-spacing: 1.8px; font-weight: 700;">INVOICE</div>
+          <div style="margin-top: 6px; font-size: 12px">
+            Invoice #: <span style="font-weight: 700"><%= data?.orderId %></span>
+          </div>
+          <div style="font-size: 12px">
+            Date: <span style="font-weight: 700"><%= new Date().toLocaleDateString("en-IN") %></span>
+          </div>
+        </div>
+      </div>
+
+      <div style="padding: 24px 28px">
+        <!-- Customer Info + Order Summary -->
+        <div style="display: flex; gap: 20px; align-items: stretch; flex-wrap: wrap">
+
+          <!-- Customer Card -->
+          <div style="flex: 1 1 320px; border: 1px solid #43c8e933; border-radius: 16px; overflow: hidden;">
+            <div style="display: flex; gap: 16px; padding: 18px">
+              <img src="https://ecommercemedia.s3.ap-south-1.amazonaws.com/Seller/dealson-logo1755516451378.png" alt="Customer" style="width: 72px; height: 72px; border-radius: 16px; object-fit: cover; border: 2px solid #43c8e9;"/>
+              <div style="flex: 1">
+                <div style="font-weight: 800; font-size: 18px; color: #0b2a2e"><%= data?.fullName %></div>
+                <div style="margin-top: 6px; font-size: 13px; color: #24424a">
+                  <div>Email: <span style="font-weight: 600"><%= data?.email %></span></div>
+                  <div>Mobile: <span style="font-weight: 600"><%= data?.phoneNumber %></span></div>
+                  <div>Address: 
+                    <span style="font-weight: 600">
+                      <%= data?.deliveryAddress?.address %>, 
+                      <%= data?.deliveryAddress?.city %>, 
+                      <%= data?.deliveryAddress?.country %> - 
+                      <%= data?.deliveryAddress?.pinCode %>
+                    </span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div style="background: #86cb9222; padding: 10px 18px; border-top: 1px dashed #86cb92; font-size: 12px; color: #1b3a2f;">
+              Thank you for shopping with <strong>Deals On</strong>! This invoice confirms your purchase details.
+            </div>
+          </div>
+
+          <!-- Order Summary Card -->
+          <div style="flex: 1 1 220px; border-radius: 16px; background: linear-gradient(135deg,#0ca76322,#0abde322); border: 1px solid #0ca76333; padding: 18px;">
+            <div style="font-size: 12px; font-weight: 700">ORDER SUMMARY</div>
+            <div style="margin-top: 12px; display: flex; justify-content: space-between; font-size: 14px;">
+              <span>Subtotal</span><strong><%= data?.totalAmount %></strong>
+            </div>
+            <div style="margin-top: 6px; display: flex; justify-content: space-between; font-size: 14px;">
+              <span>Discount</span><strong style="color:#0ca763">0</strong>
+            </div>
+            <div style="margin-top: 6px; display: flex; justify-content: space-between; font-size: 14px;">
+              <span>GST (18%)</span><strong>0</strong>
+            </div>
+            <div style="margin-top: 10px; height: 1px; background: #43c8e933"></div>
+            <div style="margin-top: 10px; display: flex; justify-content: space-between; align-items: center;">
+              <span style="font-weight: 800">Total</span>
+              <span style="font-weight: 900; font-size: 20px; color: #0b2a2e"><%= data?.totalAmount %></span>
+            </div> 
+            <div style="margin-top: 12px; font-size: 12px">
+              Payment Method: <span style="font-weight: 700"><%= data?.paymentMethod %></span><br/>
+              Status: <span style="font-weight: 800; color: #0ca763"><%= data?.transactionStatus %></span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Deal Items -->
+        <div style="margin-top: 24px; border: 1px solid #43c8e933; border-radius: 16px; overflow: hidden;">
+          <div style="display: flex; background: #43c8e910; padding: 12px 16px; font-weight: 700; font-size: 13px; color: #0b2a2e; letter-spacing: 0.4px;">
+            <div style="flex: 4">Deal / Product</div>
+            <div style="flex: 1; text-align: center">Qty</div>
+            <div style="flex: 2; text-align: right">Unit Price</div>
+            <div style="flex: 2; text-align: right">Amount</div>
+          </div>
+
+          <% data?.deal?.forEach((item) => { %>
+              <div style="display: flex; align-items: center; padding: 14px 16px; border-top: 1px dashed #43c8e933;">
+                <div style="flex: 4; display: flex; align-items: center; gap: 12px">
+                  <img src="<%= item.image %>" alt="<%= item.name %>" style="width: 40px; height: 40px; border-radius: 8px; object-fit: cover;"/>
+                  <div><div style="font-weight: 700"><%= item.name %></div></div>
+                </div>
+                <div style="flex: 1; text-align: center"><%= item.quantity %></div>
+                <div style="flex: 2; text-align: right"><%= item.price %></div>
+                <div style="flex: 2; text-align: right; font-weight: 700"><%= item.totalAmount %></div>
+              </div>
+          <% }) %>
+        </div>
+
+        <!-- Footer -->
+        <div style="margin-top: 26px; padding: 16px; text-align: center; background: #43c8e90d; border: 1px solid #43c8e933; border-radius: 14px;">
+          <div style="font-weight: 900; color: #0b2a2e">Thanks for your purchase! 🛍️</div>
+          <div style="font-size: 12px; color: #335; margin-top: 6px">This is a system-generated invoice from Deals On.</div>
+        </div>
+      </div>
+
+      <div style="height: 10px; background: linear-gradient(90deg, #0ca763, #43c8e9, #0abde3)"></div>
+    </div>
+  </body>
+</html>

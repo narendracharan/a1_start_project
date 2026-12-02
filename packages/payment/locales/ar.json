@@ -1,0 +1,11 @@
+{
+  "All subscription fetched successfully": "All subscription fetched successfully",
+  "Internal Server Error": "Internal Server Error",
+  "Subscription edited successfully": "Subscription edited successfully",
+  "Price should be greater than 0 ": "Price should be greater than 0 ",
+  "Subscription deleted successfully": "Subscription deleted successfully",
+  "Subscription details fetch successfully": "Subscription details fetch successfully",
+  "Status Disabled": "Status Disabled",
+  "Status Enabled ": "Status Enabled",
+  "No subscription found": "No subscription found"
+}

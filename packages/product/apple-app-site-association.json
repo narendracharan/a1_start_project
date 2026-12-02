@@ -1,0 +1,27 @@
+{
+    "applinks": {
+        "apps": [],
+        "details": [
+            {
+                "appID": "T2NN4N55LL.com.app.OfferYard",
+                "paths": [
+                    "/",
+                    "/products",
+                    "/products/*",
+                    "/user",
+                    "/user/*",
+                    "/payment",
+                    "/payment/*",
+                    "/announcement",
+                    "/announcement/*"
+                ]
+            }
+        ]
+    },
+    "webcredentials": {
+        "apps": [
+            "T2NN4N55LL.com.app.OfferYard"
+        ]
+    }
+}
+

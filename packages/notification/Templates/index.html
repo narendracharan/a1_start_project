@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>OTP Email Design</title>
+  </head>
+
+  <body
+    style="
+      font-family: Arial, sans-serif;
+      background-color: #f4f4f4;
+      padding: 20px;
+      margin: 0;
+    "
+  >
+    <div
+      style="
+        max-width: 600px;
+        margin: auto;
+        background: white;
+        border-radius: 8px;
+        padding: 20px;
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+      "
+    >
+      <div style="text-align: center; width: 100%">
+        <img
+          src="https://ecommercemedia.s3.ap-south-1.amazonaws.com/Seller/dealson-logo1755516451378.png"
+          style="width: 100px"
+          alt="Deals On"
+        />
+      </div>
+      <h2
+        style="
+          color: green;
+          text-align: center;
+          font-size: 1.5rem;
+          font-weight: 800;
+        "
+      >
+        Deals On
+      </h2>
+      <h2 style="color: #333; text-align: center">
+        Your OTP Code for <%= subject%>
+      </h2>
+      <p style="color: #555; line-height: 1.5; text-align: center">
+        <!-- Use the OTP code below to verify your email address: -->
+        Your OTP for registration on Deals On is.
+      </p>
+      <h1
+        style="
+          font-size: 36px;
+          color: #4caf50;
+          text-align: center;
+          letter-spacing: 2px;
+        "
+      >
+        <%=otp%>
+      </h1>
+      <p style="color: #555; line-height: 1.5; text-align: center">
+        This OTP is valid for 5 minutes.
+      </p>
+    </div>
+  </body>
+</html>

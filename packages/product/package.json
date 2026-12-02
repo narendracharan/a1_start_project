@@ -1,0 +1,19 @@
+{
+  "name": "posts",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "nodemon server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.8.0",
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.823.0",
+    "common": "workspace:*",
+    "i18n": "^0.15.1"
+  }
+}

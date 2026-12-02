@@ -1,0 +1,11 @@
+{
+	"Internal Server Error": "Internal Server Error",
+	"Success": "Success",
+	"Role is required": "Role is required",
+	"No data found": "No data found",
+	"GET_DASHBOARDS": "Get dashboard data successfully",
+	"DASHBOARD_DATA": "DASHBOARD_DATA",
+	"SERVER_ERROR": "SERVER_ERROR",
+	"WEEKLY_ORDER_DATA": "WEEKLY_ORDER_DATA",
+	"WEEKLY_ORDER_REVENUE": "WEEKLY_ORDER_REVENUE"
+}

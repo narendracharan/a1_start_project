@@ -1,0 +1,14 @@
+{
+	"Title is required": "Title is required",
+	"Description is  required": "Description is  required",
+	"Choose a valid role": "Choose a valid role",
+	"Notification added successfully": "Notification added successfully",
+	"notification listing fetched successfully": "notification listing fetched successfully",
+	"Success": "Success",
+	"Internal Server Error": "Internal Server Error",
+	"Notification deleted successfully": "Notification deleted successfully",
+	"No Data Found": "No Data Found",
+	"Already Exist": "Already Exist",
+	"PRODUCTS_TITLE":"Products status",
+	"PRODUCTS_ACCEPTED_PUSH_BODY":"Admin has been update your products status"
+}

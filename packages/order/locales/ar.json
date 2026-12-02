@@ -1,0 +1,54 @@
+{
+  "SERVER_ERROR": "خطأ داخلي في الخادم",
+  "Status Disabled": "تم تعطيل الحالة",
+  "Status Enabled ": "تم تفعيل الحالة",
+  "Server Error": "خطأ في الخادم",
+  "Success": "نجاح",
+  "No data found": "لم يتم العثور على بيانات",
+
+  "Venue is required": "المكان مطلوب",
+  "Venue Created Successfully": "تم إنشاء المكان بنجاح",
+
+  "PROVIDE_DEALS": "يرجى إدخال معرّف العرض",
+  "PROVIDE_QUANTITY": "يرجى إدخال الكمية",
+
+  "CART_ADDED": "تمت إضافة العنصر إلى السلة بنجاح",
+  "INVALID_VEHICLE": "معرّف المركبة غير صالح",
+  "GET_CARTS": "تم جلب قائمة السلة بنجاح",
+  "INVALID_CARTS": "معرّف السلة غير صالح",
+  "PRODUCT_REMOVED": "تمت إزالة العنصر من السلة بنجاح",
+  "CART_UPDATED": "تم تحديث كمية السلة بنجاح",
+
+  "ADD_ORDER": "تمت إضافة الطلب بنجاح",
+  "PROVIDE_VEHICLE": "يرجى إدخال المركبة",
+  "PROVIDE_ADDRESS": "يرجى إدخال العنوان",
+  "PROVIDE_PAYMENT_METHOD": "يرجى إدخال طريقة الدفع",
+  "PROVIDE_TRANSACTION_STATUS": "يرجى إدخال حالة المعاملة",
+  "INVALID_TRANSACTION_STATUS": "حالة المعاملة غير صالحة",
+  "TRANSACTION_DATE": "يرجى إدخال تاريخ المعاملة",
+  "TRANSACTION_ID": "يرجى إدخال معرّف المعاملة",
+  "INVALID_PAYMENT_METHOD": "طريقة الدفع غير صالحة",
+
+  "CART_EMPTY": "سلة التسوق فارغة",
+  "ADD_TO_ORDER": "تمت إضافة الطلب بنجاح",
+  "GET_ORDER": "تم جلب الطلب بنجاح",
+  "DELETED_ORDER": "تم حذف الطلب بنجاح",
+
+  "GET_TRANSACTION": "تم جلب المعاملة بنجاح",
+  "DELETED_TRANSACTION": "تم حذف المعاملة بنجاح",
+
+  "ORDER_STATUS": "تم تغيير حالة الطلب بنجاح",
+  "INVALID_ORDER_STATUS": "حالة الطلب غير صالحة",
+
+  "User id is required": "معرّف المستخدم مطلوب",
+  "No orders found": "لم يتم العثور على طلبات",
+
+  "Internal Server Error": "خطأ داخلي في الخادم",
+  "Exports successfully": "تم التصدير بنجاح",
+
+  "Sorry, deal has reached its limit": "عذرًا، لقد وصل العرض إلى الحد الأقصى",
+  "Invoice generated successfully": "تم إنشاء الفاتورة بنجاح",
+  "Sorry, deal fg has reached its limit": "عذرًا، لقد وصل العرض إلى الحد الأقصى",
+  "Order placed successfully": "تم تنفيذ الطلب بنجاح",
+  "Cart deleted successfully": "تم حذف السلة بنجاح"
+}
